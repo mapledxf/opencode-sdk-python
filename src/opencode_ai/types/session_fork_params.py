@@ -1,0 +1,12 @@
+
+from __future__ import annotations
+
+from typing_extensions import Annotated, TypedDict
+
+from .._utils import PropertyInfo
+
+__all__ = ["SessionForkParams"]
+
+
+class SessionForkParams(TypedDict, total=False):
+    message_id: Annotated[str, PropertyInfo(alias="messageID")]
